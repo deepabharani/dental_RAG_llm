@@ -1,0 +1,48 @@
+{
+  "version": "v5_gptoss120b_adaptive_k7",
+  "date": "2026-10-24",
+  "configuration": {
+    "embedding_model": "BAAI/bge-large-en-v1.5",
+    "llm_model": "openai/gpt-oss-120b",
+    "retriever_k": 7,
+    "chunk_size": 800,
+    "chunk_overlap": 150,
+    "retrieval_type": "similarity",
+    "reranking": false,
+    "prompt_version": "adaptive_reconstructed",
+    "notes": "Llama-3.3-70B with adaptive prompt, k=7, no reranking"
+  },
+  "overall_scores": {
+    "faithfulness": 0.746,
+    "answer_relevancy": 0.669,
+    "context_recall": 0.672,
+    "context_precision": 0.813
+  },
+  "scores_by_condition": {
+    "faithfulness": {
+      "bleeding_disorders": 0.832,
+      "diabetes": 0.683,
+      "hypertension": 0.762,
+      "pregnancy": 0.704
+    },
+    "answer_relevancy": {
+      "bleeding_disorders": 0.694,
+      "diabetes": 0.72,
+      "hypertension": 0.635,
+      "pregnancy": 0.662
+    },
+    "context_recall": {
+      "bleeding_disorders": 0.808,
+      "diabetes": 0.45,
+      "hypertension": 0.767,
+      "pregnancy": 0.594
+    },
+    "context_precision": {
+      "bleeding_disorders": 0.866,
+      "diabetes": 0.823,
+      "hypertension": 0.764,
+      "pregnancy": 0.85
+    }
+  },
+  "total_questions_evaluated": 72
+}

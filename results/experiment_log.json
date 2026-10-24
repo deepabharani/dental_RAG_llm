@@ -1,0 +1,46 @@
+{
+  "version": "v1_baseline",
+  "date": "2026-05-03",
+  "configuration": {
+    "embedding_model": "BAAI/bge-large-en-v1.5",
+    "llm_model": "llama-3.3-70b-versatile",
+    "retriever_k": 5,
+    "chunk_size": 800,
+    "chunk_overlap": 150,
+    "retrieval_type": "similarity",
+    "reranking": false
+  },
+  "overall_scores": {
+    "faithfulness": 0.711,
+    "answer_relevancy": 0.638,
+    "context_recall": 0.647,
+    "context_precision": 0.835
+  },
+  "scores_by_condition": {
+    "faithfulness": {
+      "bleeding_disorders": 0.704,
+      "diabetes": 0.694,
+      "hypertension": 0.707,
+      "pregnancy": 0.742
+    },
+    "answer_relevancy": {
+      "bleeding_disorders": 0.566,
+      "diabetes": 0.606,
+      "hypertension": 0.642,
+      "pregnancy": 0.722
+    },
+    "context_recall": {
+      "bleeding_disorders": 0.782,
+      "diabetes": 0.469,
+      "hypertension": 0.75,
+      "pregnancy": 0.511
+    },
+    "context_precision": {
+      "bleeding_disorders": 0.82,
+      "diabetes": 0.869,
+      "hypertension": 0.806,
+      "pregnancy": 0.87
+    }
+  },
+  "total_questions_evaluated": 72
+}
