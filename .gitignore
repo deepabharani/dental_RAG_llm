@@ -1,0 +1,32 @@
+# Secrets - never commit
+.env
+
+# Local databases and generated indexes (rebuildable from the notebooks)
+chroma_db/
+mlruns/
+mlflow.db
+*.db
+
+# Checkpoints and large intermediates
+checkpoints/
+*.pkl
+
+# Private backups
+results_full/
+_notebook_backup/
+
+# Source documents: journal PDFs are copyrighted, do not publish them
+data/documents/**/*.pdf
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+~$*
+*.docx
+*.pdf
+/URLS.txt
+/dental_rag_qa_dataset.csv
+to_remove_for_github.ipynb
+rag_config_v1.json

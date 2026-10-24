@@ -1,0 +1,68 @@
+# ============================================================
+# DENTAL CLINICAL RAG PROJECT - Requirements
+# Python 3.10+ recommended
+# Create environment: conda create -n dental_rag python=3.10
+# Activate: conda activate dental_rag
+# Install: pip install -r requirements.txt
+# ============================================================
+
+
+# ── CORE LANGCHAIN STACK ────────────────────────────────────
+langchain==0.3.7
+langchain-community==0.3.7
+langchain-core==0.3.15
+
+
+# ── LLM API CLIENTS ─────────────────────────────────────────
+# Groq (free tier - primary LLM)
+groq==0.11.0
+langchain-groq==0.2.1
+
+# OpenAI (for RAGAS evaluation only - ~$3-5 total cost)
+openai==1.51.0
+langchain-openai==0.2.3
+
+
+# ── EMBEDDINGS (local, free, no API key needed) ─────────────
+sentence-transformers==3.1.1
+# Uses BAAI/bge-small-en-v1.5 model - good for medical text
+
+
+# ── VECTOR DATABASE ──────────────────────────────────────────
+chromadb==0.5.15
+
+
+# ── DOCUMENT LOADERS ─────────────────────────────────────────
+# PDF loading
+pypdf==5.0.1
+pymupdf==1.24.11             # Better PDF parser, handles tables well
+
+# Web page loading (WebBaseLoader dependency)
+beautifulsoup4==4.12.3
+requests==2.32.3
+lxml==5.3.0
+
+
+# ── RAG EVALUATION (RAGAS) ──────────────────────────────────
+ragas==0.2.3
+datasets==3.0.1              # Required by RAGAS for test dataset handling
+
+
+# ── STREAMLIT (frontend + deployment) ───────────────────────
+streamlit==1.39.0
+
+
+# ── DATA HANDLING ────────────────────────────────────────────
+pandas==2.2.3
+numpy==1.26.4
+
+
+# ── ENVIRONMENT & UTILITIES ──────────────────────────────────
+python-dotenv==1.0.1         # Load API keys from .env file
+tqdm==4.66.5                 # Progress bars during embedding
+tiktoken==0.8.0              # Token counting
+
+
+# ── OPTIONAL: Notebook support for experimentation ──────────
+# jupyter==1.1.1
+# ipykernel==6.29.5
